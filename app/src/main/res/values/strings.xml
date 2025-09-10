@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">SAP Codelab</string>
+    <string name="action_show_all">Show All</string>
+    <string name="action_show_open">Show Open</string>
+    <string name="memo_title">Title</string>
+    <string name="new_memo">New Memo</string>
+    <string name="memo_text">Text</string>
+    <string name="action_save">Save</string>
+    <string name="memo_title_empty_error">Please provide a title for this memo</string>
+    <string name="memo_text_empty_error">Please provide a memo description</string>
+    <string name="pick_location_caption">Pick location</string>
+    <string name="no_location_picked_title">No location picked</string>
+    <string name="selected_location_text">Picked: %.5f, %.5f</string>
+    <string name="grant_location_notification_permissions"><![CDATA[Grant location & notification permissions]]></string>
+    <string name="location_text">Latitude: %1$s, Longtitude: %2$s</string>
+    <string name="allow_background_location">Allow background location</string>
+    <string name="in_app_permissions_desc">To notify you when you approach a memo location, allow \"Allow all the time\" in App permissions.</string>
+    <string name="open_settings_caption">Open Settings</string>
+    <string name="not_now_caption">Not now</string>
+    <string name="package_title">package</string>
+
+    <!-- Channels -->
+    <string name="nc_reminder_name">Memo Reminders</string>
+    <string name="nc_reminder_desc">Notifications when you reach memo locations</string>
+    <string name="nc_service_name">Location Tracking</string>
+    <string name="nc_service_desc">Foreground service for location tracking</string>
+
+    <!-- Foreground service text -->
+    <string name="notif_service_title">Location reminders active</string>
+    <string name="notif_service_text">Tracking distance to your memos…</string>
+
+    <!-- Group summary -->
+    <string name="notif_group_title">Location reminders</string>
+</resources>
